@@ -1450,6 +1450,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🛒"
             projects: [
                 Project {
+                    name: "kardio"
+                    url: "https://github.com/dzmitrys-dev/kardio"
+                    kind: .Program
+                    about: "Pre-alpha web framework with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development."
+                },
+                Project {
                     name: "BloodMesh"
                     url: "https://github.com/saahiyo/BloodMesh"
                     kind: .Program
