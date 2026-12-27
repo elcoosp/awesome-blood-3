@@ -1453,7 +1453,7 @@ pub fn topics() -> Vec<Topic> {
                     name: "kardio"
                     url: "https://github.com/dzmitrys-dev/kardio"
                     kind: .Program
-                    about: "Pre-alpha web framework with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development."
+                    about: "Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches."
                 },
                 Project {
                     name: "BloodMesh"

@@ -457,7 +457,7 @@ The status shows the latest result:
 | **[dreyri](https://github.com/aoprisan/dreyri)** | [@aoprisan](https://github.com/aoprisan) | 📦 Experimental framework for live web apps in the style of Elm, run on the server and kept in sync in every open tab. | ✅ |
 | **[hemog](https://github.com/B0redDev/hemog)** | [@B0redDev](https://github.com/B0redDev) | 💻 Draws social cards from a title and photos, for sites in PHP, Python or JavaScript. | ✅ |
 | **[html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Cleans untrusted HTML against an allowlist to prevent XSS. | ✅ |
-| **[kardio](https://github.com/dzmitrys-dev/kardio)** | [@dzmitrys-dev](https://github.com/dzmitrys-dev) | 💻 Pre-alpha web framework with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development. | ➖ |
+| **[kardio](https://github.com/dzmitrys-dev/kardio)** | [@dzmitrys-dev](https://github.com/dzmitrys-dev) | 💻 Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches. | ➖ |
 | **[keel](https://github.com/404khai/keel)** | [@404khai](https://github.com/404khai) | 💻 Platform for back-office web apps that compile to one program, with SQLite and PDF included. | ✅ |
 
 <!-- end of community projects -->
