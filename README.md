@@ -456,6 +456,7 @@ The status shows the latest result:
 | **[columns](https://github.com/Dava96/columns)** | [@Dava96](https://github.com/Dava96) | 📦 Derives structure-of-arrays collections from ordinary structs and lets you choose storage for each field. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/188) |
 | **[humanize](https://github.com/infinitytmbots/humanize.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 Formats and parses human-readable numbers, sizes and durations, and displays relative times. | ✅ |
 | **[libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Port of Google's libphonenumber that parses, validates and formats phone numbers of every country. | ✅ |
+| **[nldate](https://github.com/JellyPork/blood-nldate)** | [@JellyPork](https://github.com/JellyPork) | 📦 Finds dates, times and ranges in English and Spanish text. | ➖ |
 | **[openhours-blood](https://github.com/chneau/openhours-blood)** | [@chneau](https://github.com/chneau) | 📦 Parses and queries a subset of the OpenStreetMap opening hours format. | ✅ |
 | **[parla-blood](https://github.com/parlajs/parla-blood)** | [@parlajs](https://github.com/parlajs) | 📦 Experimental localized messages that are checked when the program compiles. | ✅ |
 | **[uap-blood](https://github.com/Siemko/uap-blood)** | [@Siemko](https://github.com/Siemko) | 📦 Detects browsers, operating systems and devices from user agent strings, as a port of uap-go. | ✅ |

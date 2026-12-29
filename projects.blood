@@ -1327,6 +1327,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Port of Google's libphonenumber that parses, validates and formats phone numbers of every country."
                 },
                 Project {
+                    name: "nldate"
+                    url: "https://github.com/JellyPork/blood-nldate"
+                    kind: .Package
+                    path: .Some("nldate")
+                    about: "Finds dates, times and ranges in English and Spanish text."
+                },
+                Project {
                     name: "uap-blood"
                     url: "https://github.com/Siemko/uap-blood"
                     kind: .Package
