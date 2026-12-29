@@ -1540,6 +1540,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Rebuilds photos from geometric shapes in the browser and exports the result as SVG."
                 },
                 Project {
+                    name: "blood-erp"
+                    url: "https://github.com/JellyPork/blood-erp"
+                    kind: .Program
+                    about: "Experimental ERP on PostgreSQL with accounting, stock, sales, purchases and modules from other repositories."
+                },
+                Project {
                     name: "blood-feed"
                     url: "https://github.com/jamesward/blood-feed"
                     kind: .Package
