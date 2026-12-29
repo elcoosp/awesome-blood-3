@@ -380,6 +380,7 @@ The status shows the latest result:
 | **[komplexkonjugat/blood-oath](https://github.com/komplexkonjugat/blood-oath)** | [@komplexkonjugat](https://github.com/komplexkonjugat) | 💻 Formal contract and equivalence verifier for Blood with a 704-line proof kernel and independent Lean 4 soundness proofs. | ➖ |
 | **[Onik97/blood-transfusion](https://github.com/Onik97/blood-transfusion)** | [@Onik97](https://github.com/Onik97) | 💻 Experiment that builds Blood programs for Windows and macOS from Linux, with Zig as the linker. | ✅ |
 | **[snippets](https://github.com/lamg/snippets)** | [@lamg](https://github.com/lamg) | 💻 Language server that completes code snippets, made for Helix. | ✅ |
+| **[stagehand](https://github.com/dass-blood/stagehand)** | [@dass-blood](https://github.com/dass-blood) | 💻 Headless semantic UI automation library and replay CLI for Blood pkg/ui apps through the accessibility tree. | ➖ |
 | **[stark-blood](https://github.com/starkwm/stark-blood)** | [@starkwm](https://github.com/starkwm) | 📦 Libraries for macOS system services, such as global hotkeys and application changes. | ➖ |
 | **[violet-blood](https://github.com/third774/violet-blood)** | [@third774](https://github.com/third774) | 📦 Experimental SDK for writing small native VioletOS apps. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/26) |
 

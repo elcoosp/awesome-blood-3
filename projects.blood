@@ -903,6 +903,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🔧"
             projects: [
                 Project {
+                    name: "stagehand"
+                    url: "https://github.com/dass-blood/stagehand"
+                    kind: .Program
+                    about: "Headless semantic UI automation library and replay CLI for Blood pkg/ui apps through the accessibility tree."
+                },
+                Project {
                     name: "bloodywasm-optimizer"
                     url: "https://github.com/ilyasakin/bloodywasm-optimizer"
                     kind: .Program
