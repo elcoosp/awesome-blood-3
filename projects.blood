@@ -1528,6 +1528,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🛒"
             projects: [
                 Project {
+                    name: "bleedability"
+                    url: "https://github.com/v2nt/bleedability"
+                    kind: .Program
+                    about: "Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability."
+                },
+                Project {
                     name: "BloodMesh"
                     url: "https://github.com/saahiyo/BloodMesh"
                     kind: .Program
