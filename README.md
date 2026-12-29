@@ -274,6 +274,7 @@ The status shows the latest result:
 | **[bloodkit](https://github.com/ilyasakin/bloodkit)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Sandboxed virtual Bash shell and in-memory VFS in pure Blood with native CLI, C ABI and zero-import WebAssembly. | ✅ |
 | **[BloodLog](https://github.com/0xkernveil/BloodLog)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Detects and correlates events in local logs of many formats, with Sigma rules. | ✅ |
 | **[bloodpdf](https://github.com/ilyasakin/bloodpdf)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, zero-import WebAssembly, and npm, PyPI, NuGet, and Homebrew packages. | ✅ |
+| **[bloodrun](https://github.com/nashgc/bloodrun)** | [@nashgc](https://github.com/nashgc) | 💻 Shows every Linux autostart entry in one table, from desktop apps and systemd to cron and Docker. | ➖ |
 | **[boodle](https://github.com/crqch/boodle)** | [@crqch](https://github.com/crqch) | 💻 Client for the Moodle learning platform, ported from Noodle. | ✅ |
 | **[bport](https://github.com/gonzalogjuka/bport)** | [@gonzalogjuka](https://github.com/gonzalogjuka) | 💻 Shows which program is using a port on Windows, and closes it after asking. | ➖ |
 | **[brsync](https://github.com/isturiz/brsync)** | [@isturiz](https://github.com/isturiz) | 💻 Early port of rsync that speaks its wire protocol, so the other end can be stock rsync. | ✅ |
