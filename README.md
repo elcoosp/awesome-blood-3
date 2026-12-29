@@ -373,6 +373,7 @@ The status shows the latest result:
 | **[blu](https://github.com/cortesi/blu)** | [@cortesi](https://github.com/cortesi) | 📦 An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine. | ➖ |
 | **[blud](https://github.com/2na3k/blud)** | [@2na3k](https://github.com/2na3k) | 💻 Language server for Blood, with clients for VS Code, Zed and Neovim. | ✅ |
 | **[bpip](https://github.com/tryalan-ai/bpip)** | [@tryalan-ai](https://github.com/tryalan-ai) | 💻 Reimplementation of pip that installs Python packages. | ➖ |
+| **[BReview](https://github.com/raheelriax/breview)** | [@raheelriax](https://github.com/raheelriax) | 💻 Mac app for reviewing GitHub pull requests, with notes from your own coding agent on the lines of the diff. | ➖ |
 | **[buildpack-blood](https://github.com/jamesward/buildpack-blood)** | [@jamesward](https://github.com/jamesward) | 💻 Heroku buildpack that compiles Blood apps and deploys only the executable. | ➖ |
 | **[dockerfile](https://github.com/yuseferi/blood-contrib)** | [@yuseferi](https://github.com/yuseferi) | 📦 Reads Dockerfiles into their instructions. | ✅ |
 | **[fleam](https://github.com/regueiroangel/fleam)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 Makes SVG files smaller, as a port of the default preset of SVGO. | ✅ |
