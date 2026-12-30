@@ -329,6 +329,7 @@ The status shows the latest result:
 | **[blood-calculator](https://github.com/pedrohvsouza/blood-calculator)** | [@pedrohvsouza](https://github.com/pedrohvsouza) | 💻 Rewrite of GNOME Calculator for Wayland, with the same modes and shortcuts. | ➖ |
 | **[bloodfin](https://github.com/yannkb/bloodfin)** | [@yannkb](https://github.com/yannkb) | 💻 Unofficial macOS client for Jellyfin media servers. | ➖ |
 | **[bloodliner](https://github.com/saiashirwad/bloodliner)** | [@saiashirwad](https://github.com/saiashirwad) | 💻 Outliner for Mac that keeps notes as Markdown files. | ➖ |
+| **[bloodshell](https://github.com/0x7C2f/bloodshell)** | [@0x7C2f](https://github.com/0x7C2f) | 💻 Native terminal emulator for Wayland and Xorg with toggleable wgpu and wl_shm backends. | ➖ |
 | **[Bloodsnap](https://github.com/navinor/bloodsnap)** | [@navinor](https://github.com/navinor) | 💻 Takes and marks up screenshots and records the screen on Windows, with experimental macOS and Linux builds. | ➖ |
 | **[BloodyRAR](https://github.com/t12lve/BloodyRAR)** | [@t12lve](https://github.com/t12lve) | 💻 Archive manager for Windows that opens and extracts ZIP, RAR, 7Z and TAR files. | ✅ |
 | **[bwl](https://github.com/ribelo/bwl)** | [@ribelo](https://github.com/ribelo) | 📦 Wayland wire protocol, XML code generator, compositor core and client library in Blood without libwayland. | ➖ |

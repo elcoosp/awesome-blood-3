@@ -780,6 +780,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Needs macOS.")
                 },
                 Project {
+                    name: "bloodshell"
+                    url: "https://github.com/0x7C2f/bloodshell"
+                    kind: .Program
+                    about: "Native terminal emulator for Wayland and Xorg with toggleable wgpu and wl_shm backends."
+                    skip: .Some("Needs Wayland/XCB, xkbcommon, FreeType, Fontconfig, and wgpu-native system libraries.")
+                },
+                Project {
                     name: "Bloodsnap"
                     url: "https://github.com/navinor/bloodsnap"
                     kind: .Program
