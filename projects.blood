@@ -406,6 +406,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "bloodfind"
+                    url: "https://github.com/jezzerstudio/bloodfind"
+                    kind: .Program
+                    about: "Finds files by name recursively, a small fd clone that skips .git and filters by extension and type."
+                },
+                Project {
                     name: "bloodpdf"
                     url: "https://github.com/ilyasakin/bloodpdf"
                     kind: .Program
