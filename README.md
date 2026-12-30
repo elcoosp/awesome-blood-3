@@ -432,7 +432,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
-| **[rubro](https://github.com/caionunespn/rubro)** | [@caionunespn](https://github.com/caionunespn) | 📦 UI components for Blood Native that a command copies into your app, so you can edit them. | ➖ |
+| **[rubro](https://github.com/caionunespn/rubro)** | [@caionunespn](https://github.com/caionunespn) | 📦 UI components for Blood Native and blood-web that a command copies into your app, so you can edit them. | ➖ |
 
 ### 🔬 Science and geometry
 
