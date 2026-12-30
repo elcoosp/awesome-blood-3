@@ -406,6 +406,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "bloodjq"
+                    url: "https://github.com/jezzerstudio/bloodjq"
+                    kind: .Program
+                    about: "Queries and pretty-prints JSON from the terminal, a small jq clone."
+                },
+                Project {
                     name: "bloodpdf"
                     url: "https://github.com/ilyasakin/bloodpdf"
                     kind: .Program
