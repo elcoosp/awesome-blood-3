@@ -188,6 +188,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Socket.IO server and client that works with the official JavaScript packages."
                 },
                 Project {
+                    name: "blood-dav"
+                    url: "https://github.com/blood-labs/blood-dav"
+                    kind: .Program
+                    about: "Standalone WebDAV server for testing sync clients with files in memory or on disk."
+                },
+                Project {
                     name: "blood-fetch"
                     url: "https://github.com/jamesward/blood-fetch"
                     kind: .Package
