@@ -260,6 +260,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
+| **[aorte](https://github.com/elcoosp/aorte)** | [@elcoosp](https://github.com/elcoosp) | 📦 CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner. | ➖ |
 | **[apexkb-blood](https://github.com/estridell/apexkb-blood)** | [@estridell](https://github.com/estridell) | 💻 Controls SteelSeries Apex keyboards on Linux, from key colors to the OLED screen. | ✅ |
 | **[baoc](https://github.com/WillCraig/baoc)** | [@WillCraig](https://github.com/WillCraig) | 💻 Early client for Advent of Code, a reimplementation of aoc-cli. | ✅ |
 | **[bcloc](https://github.com/caspiano/blood-cloc)** | [@caspiano](https://github.com/caspiano) | 💻 Counts code, comments and blank lines by language. | ✅ |

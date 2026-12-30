@@ -628,6 +628,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Jumps to the directories you use most, a port of zoxide that shares its database and understands typos."
                 },
+                Project {
+                    name: "aorte"
+                    url: "https://github.com/elcoosp/aorte"
+                    kind: .Package
+                    about: "CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner."
+                },
             ]
         },
         Topic {
