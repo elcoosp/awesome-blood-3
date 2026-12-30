@@ -956,6 +956,12 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Written in shell.")
                 },
                 Project {
+                    name: "curdle"
+                    url: "https://github.com/RefuseOdd/curdle"
+                    kind: .Program
+                    about: "Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files."
+                },
+                Project {
                     name: "blood-flake"
                     url: "https://github.com/itsethandev/blood-flake"
                     kind: .Program
