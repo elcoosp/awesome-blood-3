@@ -303,6 +303,7 @@ The status shows the latest result:
 |---|---|---|:---:|
 | **[BloodDB](https://github.com/0xkernveil/BloodDB)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Embedded single-file database with versions, branches, diffs and merges. | ✅ |
 | **[bson](https://github.com/infinitytmbots/bson.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 BSON and MongoDB Extended JSON. | ✅ |
+| **[clot](https://github.com/elcoosp/clot)** | [@elcoosp](https://github.com/elcoosp) | 📦 Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations. | ➖ |
 | **[iceblood](https://github.com/nicosuave/iceblood)** | [@nicosuave](https://github.com/nicosuave) | 💻 An analytical SQL query engine for Apache Iceberg tables on object storage, written in pure Blood. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/198) |
 | **[linq](https://github.com/dzmitrys-dev/linq-blood-lang)** | [@dzmitrys-dev](https://github.com/dzmitrys-dev) | 📦 Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL. | ✅ |
 | **[mongo](https://github.com/infinitytmbots/mongo.blood)** | [@infinitytmbots](https://github.com/infinitytmbots) | 📦 A MongoDB client for Blood Lang. | ✅ |
