@@ -1370,6 +1370,12 @@ pub fn topics() -> Vec<Topic> {
                     about: "Experimental localized messages that are checked when the program compiles."
                     path: .Some("parla")
                 },
+                Project {
+                    name: "glotte"
+                    url: "https://github.com/elcoosp/glotte"
+                    kind: .Package
+                    about: "CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing."
+                },
             ]
         },
         Topic {
