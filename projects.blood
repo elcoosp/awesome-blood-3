@@ -1534,6 +1534,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🛒"
             projects: [
                 Project {
+                    name: "bloodleaf"
+                    url: "https://github.com/imsus/bloodleaf"
+                    kind: .Program
+                    about: "Static site generator for Markdown and HTML templates that compares the finished site before and after a change."
+                },
+                Project {
                     name: "BloodMesh"
                     url: "https://github.com/saahiyo/BloodMesh"
                     kind: .Program
