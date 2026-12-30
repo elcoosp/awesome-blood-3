@@ -406,6 +406,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "blooddu"
+                    url: "https://github.com/jezzerstudio/blooddu"
+                    kind: .Program
+                    about: "Shows disk usage by folder with a visual bar, sorted largest first, a small dust clone."
+                },
+                Project {
                     name: "bloodpdf"
                     url: "https://github.com/ilyasakin/bloodpdf"
                     kind: .Program

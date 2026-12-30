@@ -270,6 +270,7 @@ The status shows the latest result:
 | **[blood-pressure](https://github.com/fedeya/blood-pressure)** | [@fedeya](https://github.com/fedeya) | 💻 Shows the CPU load of a Mac or a process as a heart monitor. | ➖ |
 | **[blood-transfusion](https://github.com/robzilla1738/blood-transfusion)** | [@robzilla1738](https://github.com/robzilla1738) | 💻 Sends encrypted files to another computer with a short code, compatible with magic-wormhole. | ✅ |
 | **[bloodChef](https://github.com/slfg/bloodChef)** | [@slfg](https://github.com/slfg) | 💻 Decodes, converts and analyzes data for reverse engineering and forensics, inspired by CyberChef. | ✅ |
+| **[blooddu](https://github.com/jezzerstudio/blooddu)** | [@jezzerstudio](https://github.com/jezzerstudio) | 💻 Shows disk usage by folder with a visual bar, sorted largest first, a small dust clone. | ➖ |
 | **[bloodground](https://github.com/praveenperera/bloodground)** | [@praveenperera](https://github.com/praveenperera) | 💻 Five small programs, including a graph auditor, a speaker diff for RTTM files and a Markdown indexer. | ✅ |
 | **[bloodkit](https://github.com/ilyasakin/bloodkit)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Sandboxed virtual Bash shell and in-memory VFS in pure Blood with native CLI, C ABI and zero-import WebAssembly. | ✅ |
 | **[BloodLog](https://github.com/0xkernveil/BloodLog)** | [@0xkernveil](https://github.com/0xkernveil) | 💻 Detects and correlates events in local logs of many formats, with Sigma rules. | ✅ |
