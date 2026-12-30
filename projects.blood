@@ -406,6 +406,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "bloodgrep"
+                    url: "https://github.com/jezzerstudio/bloodgrep"
+                    kind: .Program
+                    about: "Searches files for a pattern recursively, a small ripgrep clone with SIMD literal search and a regex subset."
+                },
+                Project {
                     name: "bloodpdf"
                     url: "https://github.com/ilyasakin/bloodpdf"
                     kind: .Program
