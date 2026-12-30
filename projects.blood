@@ -1086,6 +1086,12 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("pkg/macos")
                     skip: .Some("Needs macOS.")
                 },
+                Project {
+                    name: "coag"
+                    url: "https://github.com/elcoosp/coag"
+                    kind: .Package
+                    about: "Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses."
+                },
             ]
         },
         Topic {
