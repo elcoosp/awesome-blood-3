@@ -1167,6 +1167,12 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("blood2d")
                 },
                 Project {
+                    name: "bloodengine"
+                    url: "https://github.com/4cecoder/bloodengine"
+                    kind: .Program
+                    about: "3D game engine with rollback netcode, physics, cloth and crowds of animated people, and a seaside Rio town to walk around in."
+                },
+                Project {
                     name: "bloody"
                     url: "https://github.com/devteapot/bloody"
                     kind: .Program

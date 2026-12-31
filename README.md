@@ -393,6 +393,7 @@ The status shows the latest result:
 | **[blood2d](https://github.com/sapatevaibhav/blood2D)** | [@sapatevaibhav](https://github.com/sapatevaibhav) | 📦 Code-first 2D game framework for Android with Aseprite decoding, sprite batching, SDF text, saves, Vulkan/GLES 3.0 rendering, and AAudio sound. | ✅ |
 | **[bloodcraft](https://github.com/nearbycoder/bloodcraft)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 Sandbox game made of blocks, alone or with friends, with plugins. | ➖ |
 | **[blooddoom](https://github.com/ilyasakin/blooddoom)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 DOOM .wad engine in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly. | ✅ |
+| **[bloodengine](https://github.com/4cecoder/bloodengine)** | [@4cecoder](https://github.com/4cecoder) | 💻 3D game engine with rollback netcode, physics, cloth and crowds of animated people, and a seaside Rio town to walk around in. | ➖ |
 | **[bloodopolis](https://github.com/SuarezPM/bloodopolis)** | [@SuarezPM](https://github.com/SuarezPM) | 💻 City simulation ported from Micropolis, with a country of 1,000 live cities in one browser tab. | ✅ |
 | **[bloodquake](https://github.com/ilyasakin/bloodquake)** | [@ilyasakin](https://github.com/ilyasakin) | 💻 Quake 1 BSP29 and MDL software renderer and engine in pure Blood targeting native ANSI terminals and zero-import WebAssembly. | ✅ |
 | **[bloodsweeper](https://github.com/luiscleto/bloodsweeper)** | [@luiscleto](https://github.com/luiscleto) | 💻 Minesweeper with a no-guess assist, playable in the browser. | ✅ |
