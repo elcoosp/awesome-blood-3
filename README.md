@@ -327,6 +327,7 @@ The status shows the latest result:
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
 | **[blood-calculator](https://github.com/pedrohvsouza/blood-calculator)** | [@pedrohvsouza](https://github.com/pedrohvsouza) | 💻 Rewrite of GNOME Calculator for Wayland, with the same modes and shortcuts. | ➖ |
+| **[blood-menubar](https://github.com/lucilu1320/blood-menubar)** | [@lucilu1320](https://github.com/lucilu1320) | 📦 Makes menu bar and tray apps for macOS, Windows and Linux, with menus, notifications and windows. | ➖ |
 | **[bloodfin](https://github.com/yannkb/bloodfin)** | [@yannkb](https://github.com/yannkb) | 💻 Unofficial macOS client for Jellyfin media servers. | ➖ |
 | **[bloodliner](https://github.com/saiashirwad/bloodliner)** | [@saiashirwad](https://github.com/saiashirwad) | 💻 Outliner for Mac that keeps notes as Markdown files. | ➖ |
 | **[Bloodsnap](https://github.com/navinor/bloodsnap)** | [@navinor](https://github.com/navinor) | 💻 Takes and marks up screenshots and records the screen on Windows, with experimental macOS and Linux builds. | ➖ |
