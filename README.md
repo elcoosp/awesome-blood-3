@@ -432,6 +432,7 @@ The status shows the latest result:
 
 | Project | Author | What it does | Status |
 |---|---|---|:---:|
+| **[rubrica](https://github.com/caionunespn/rubrica)** | [@caionunespn](https://github.com/caionunespn) | 💻 A component catalog for Blood Native, where each state of a component is a function in Blood that opens in the browser and on the phone. | ➖ |
 | **[rubro](https://github.com/caionunespn/rubro)** | [@caionunespn](https://github.com/caionunespn) | 📦 UI components for Blood Native that a command copies into your app, so you can edit them. | ➖ |
 
 ### 🔬 Science and geometry
