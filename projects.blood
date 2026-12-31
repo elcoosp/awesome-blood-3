@@ -1486,6 +1486,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🔬"
             projects: [
                 Project {
+                    name: "hematite"
+                    url: "https://github.com/desboisGIT/hematite"
+                    kind: .Package
+                    about: "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products."
+                },
+                Project {
                     name: "bleeding-earcut"
                     url: "https://github.com/lassenordahl/bleeding-earcut"
                     kind: .Package

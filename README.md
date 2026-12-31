@@ -444,6 +444,7 @@ The status shows the latest result:
 | **[bloodsheds](https://github.com/raythurman2386/bloodsheds)** | [@raythurman2386](https://github.com/raythurman2386) | 📦 Computes water flow, catchments and river networks from elevation data, as a port of pysheds. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/194) |
 | **[bloodvh](https://github.com/lassenordahl/bloodvh)** | [@lassenordahl](https://github.com/lassenordahl) | 📦 Raycasts, closest points and collision tests for triangle meshes. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/195) |
 | **[gyrase](https://github.com/zaydiscold/gyrase)** | [@zaydiscold](https://github.com/zaydiscold) | 💻 Searches, aligns, translates and cleans up DNA and protein files. | ✅ |
+| **[hematite](https://github.com/desboisGIT/hematite)** | [@desboisGIT](https://github.com/desboisGIT) | 📦 NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products. | ➖ |
 | **[rhumb-tiler](https://github.com/swork1/rhumb-tiler)** | [@swork1](https://github.com/swork1) | 💻 Early vector tile builder that writes points from GeoJSON and CSV to MBTiles. | ✅ |
 
 ### 🧰 Utilities
