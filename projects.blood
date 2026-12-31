@@ -1033,6 +1033,13 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("cli")
                 },
                 Project {
+                    name: "wes/bloodbank"
+                    url: "https://github.com/wes/bloodbank"
+                    kind: .Program
+                    about: "Indexes every public package manifest on GitHub, and serves a site with capability badges and generated API docs."
+                    path: .Some("crawler")
+                },
+                Project {
                     name: "bloodver"
                     url: "https://github.com/wezter96/bloodver"
                     kind: .Program
