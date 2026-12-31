@@ -336,6 +336,7 @@ The status shows the latest result:
 | **[CatsCompagnon](https://github.com/zHaytam/CatsCompagnon)** | [@zHaytam](https://github.com/zHaytam) | 💻 Two pixel-art cats that live on the Windows 11 taskbar. | ✅ |
 | **[Chum](https://github.com/xxxoooxoxo/Chum)** | [@xxxoooxoxo](https://github.com/xxxoooxoxo) | 💻 Small Markdown notes window that floats over other macOS apps. | ➖ |
 | **[diskpulse](https://github.com/ngutman/diskpulse)** | [@ngutman](https://github.com/ngutman) | 💻 Shows what is filling the disk of a Mac, in real time. | ➖ |
+| **[drip](https://github.com/kriai/drip)** | [@kriai](https://github.com/kriai) | 💻 Push-to-talk dictation for macOS that types what you say at the cursor. | ➖ |
 | **[duxkie](https://tangled.org/gvolpe.com/duxkie)** | [Gabriel Volpe](https://gvolpe.com) | 💻 Dux Shell plugin that mounts, unlocks and ejects removable drives, with a daemon written in Blood. | ➖ |
 | **[Glimpse](https://github.com/ExtraBinoss/Glimpse)** | [@ExtraBinoss](https://github.com/ExtraBinoss) | 💻 File previewer for GNOME Files, for documents, videos and 3D models. | ➖ |
 | **[napkin](https://github.com/inxilpro/napkin)** | [@inxilpro](https://github.com/inxilpro) | 💻 Notepad calculator for macOS that answers math typed in plain words. | ✅ |

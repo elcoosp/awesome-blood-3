@@ -787,6 +787,13 @@ pub fn topics() -> Vec<Topic> {
                     skip: .Some("Needs X11, Cairo, D-Bus and ffmpeg.")
                 },
                 Project {
+                    name: "drip"
+                    url: "https://github.com/kriai/drip"
+                    kind: .Program
+                    about: "Push-to-talk dictation for macOS that types what you say at the cursor."
+                    skip: .Some("Needs macOS.")
+                },
+                Project {
                     name: "bloodliner"
                     url: "https://github.com/saiashirwad/bloodliner"
                     kind: .Program
