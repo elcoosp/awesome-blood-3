@@ -1617,6 +1617,12 @@ pub fn topics() -> Vec<Topic> {
                     kind: .Program
                     about: "Platform for back-office web apps that compile to one program, with SQLite and PDF included."
                 },
+                Project {
+                    name: "bloodstat"
+                    url: "https://github.com/ogentoai/bloodstat"
+                    kind: .Program
+                    about: "Product analytics server that takes events from PostHog's own SDKs, with funnels, session replays and feature flags."
+                },
             ]
         },
         Topic {

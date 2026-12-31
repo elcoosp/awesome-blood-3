@@ -472,6 +472,7 @@ The status shows the latest result:
 | **[bloodboard](https://github.com/dennist12/bloodboard)** | [@dennist12](https://github.com/dennist12) | 💻 Small kanban board with server-rendered pages and SQLite. | ✅ |
 | **[bloodmark](https://github.com/farhanmansurii/bloodmark)** | [@farhanmansurii](https://github.com/farhanmansurii) | 💻 Page editor SDK that draws JSON documents to PDF and to an HTML canvas. | ✅ |
 | **[BloodMesh](https://github.com/saahiyo/BloodMesh)** | [@saahiyo](https://github.com/saahiyo) | 💻 Rebuilds photos from geometric shapes in the browser and exports the result as SVG. | ✅ |
+| **[bloodstat](https://github.com/ogentoai/bloodstat)** | [@ogentoai](https://github.com/ogentoai) | 💻 Product analytics server that takes events from PostHog's own SDKs, with funnels, session replays and feature flags. | ➖ |
 | **[bloodyapi](https://github.com/onurceri/bloodyapi)** | [@onurceri](https://github.com/onurceri) | 📦 Early API framework where the signature of a function defines its route and its checks. | ✅ |
 | **[bsoup](https://github.com/dallas-ng/bsoup)** | [@dallas-ng](https://github.com/dallas-ng) | 📦 Port of Python's Beautiful Soup that parses, searches, edits and prints HTML and XML. | ✅ |
 | **[dreyri](https://github.com/aoprisan/dreyri)** | [@aoprisan](https://github.com/aoprisan) | 📦 Experimental framework for live web apps in the style of Elm, run on the server and kept in sync in every open tab. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/196) |
