@@ -146,7 +146,7 @@ Made by the community, not by the Blood team. Built something in Blood? [Add it]
 
 <!-- community projects: generated from projects.blood by `blood run -- write`, do not edit by hand. -->
 
-**Browse:** [🤖 AI agents](#-ai-agents) · [🧠 AI and search](#-ai-and-search) · [🌐 APIs and networking](#-apis-and-networking) · [🎬 Audio and video](#-audio-and-video) · [📟 Command line](#-command-line) · [💾 Databases](#-databases) · [🧪 Demos and experiments](#-demos-and-experiments) · [🎨 Desktop apps](#-desktop-apps) · [🔧 Developer tools](#-developer-tools) · [🎮 Games](#-games) · [⚡ GPU](#-gpu) · [📝 Markdown](#-markdown) · [📱 Mobile](#-mobile) · [🔬 Science and geometry](#-science-and-geometry) · [🧰 Utilities](#-utilities) · [🛒 Web](#-web)
+**Browse:** [🤖 AI agents](#-ai-agents) · [🧠 AI and search](#-ai-and-search) · [🌐 APIs and networking](#-apis-and-networking) · [🎬 Audio and video](#-audio-and-video) · [📟 Command line](#-command-line) · [💾 Databases](#-databases) · [🧪 Demos and experiments](#-demos-and-experiments) · [🎨 Desktop apps](#-desktop-apps) · [🔧 Developer tools](#-developer-tools) · [🎮 Games](#-games) · [⚡ GPU](#-gpu) · [📝 Markdown](#-markdown) · [📱 Mobile](#-mobile) · [🔬 Science and geometry](#-science-and-geometry) · [🪟 User interface](#-user-interface) · [🧰 Utilities](#-utilities) · [🛒 Web](#-web)
 
 📦 **Package:** add it to your project, with the command in its README.<br>
 💻 **Program:** install it and run it.
@@ -445,6 +445,12 @@ The status shows the latest result:
 | **[bloodvh](https://github.com/lassenordahl/bloodvh)** | [@lassenordahl](https://github.com/lassenordahl) | 📦 Raycasts, closest points and collision tests for triangle meshes. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/195) |
 | **[gyrase](https://github.com/zaydiscold/gyrase)** | [@zaydiscold](https://github.com/zaydiscold) | 💻 Searches, aligns, translates and cleans up DNA and protein files. | ✅ |
 | **[rhumb-tiler](https://github.com/swork1/rhumb-tiler)** | [@swork1](https://github.com/swork1) | 💻 Early vector tile builder that writes points from GeoJSON and CSV to MBTiles. | ✅ |
+
+### 🪟 User interface
+
+| Project | Author | What it does | Status |
+|---|---|---|:---:|
+| **[serumui](https://github.com/rishabhx29/serumui)** | [@rishabhx29](https://github.com/rishabhx29) | 📦 Component library for Blood's native UI package, with 151 components, six palettes, shaders, a registry and a browser showcase. | ➖ |
 
 ### 🧰 Utilities
 
