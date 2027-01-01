@@ -406,6 +406,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "📟"
             projects: [
                 Project {
+                    name: "cadaver"
+                    url: "https://github.com/Archee-Studio/cadaver"
+                    kind: .Program
+                    about: "Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files."
+                },
+                Project {
                     name: "bloodpdf"
                     url: "https://github.com/ilyasakin/bloodpdf"
                     kind: .Program
