@@ -181,6 +181,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🌐"
             projects: [
                 Project {
+                    name: "Tokiobleeds"
+                    url: "https://github.com/yuriharrison/Tokiobleeds"
+                    kind: .Package
+                    about: "Runs nonblocking TCP connections with individual deadlines and bounded parallel jobs."
+                },
+                Project {
                     name: "socketio"
                     url: "https://github.com/JellyPork/blood-socketio"
                     kind: .Package

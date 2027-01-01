@@ -238,6 +238,7 @@ The status shows the latest result:
 | **[socketio](https://github.com/JellyPork/blood-socketio)** | [@JellyPork](https://github.com/JellyPork) | 📦 Socket.IO server and client that works with the official JavaScript packages. | ✅ |
 | **[telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood)** | [@distortriver](https://github.com/distortriver) | 📦 Telegram Bot API library with every method and type, long polling, webhooks and file uploads. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/186) |
 | **[temporal-blood](https://github.com/jmeyers35/temporal-blood)** | [@jmeyers35](https://github.com/jmeyers35) | 📦 Experimental Temporal SDK that runs workflows written in Blood over gRPC. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/170) |
+| **[Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds)** | [@yuriharrison](https://github.com/yuriharrison) | 📦 Runs nonblocking TCP connections with individual deadlines and bounded parallel jobs. | ➖ |
 
 ### 🎬 Audio and video
 
