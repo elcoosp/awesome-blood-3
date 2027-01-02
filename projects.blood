@@ -1113,6 +1113,12 @@ pub fn topics() -> Vec<Topic> {
                     path: .Some("app")
                     skip: .Some("Needs macOS.")
                 },
+                Project {
+                    name: "thrombin"
+                    url: "https://github.com/elcoosp/thrombin"
+                    kind: .Package
+                    about: "Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI."
+                },
             ]
         },
         Topic {
